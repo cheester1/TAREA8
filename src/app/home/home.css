@@ -1,0 +1,125 @@
+
+.hero {
+  /* Remove white borders/radius. Use full-width background. */
+  position: relative;
+  width: 100%;
+  min-height: 570px;
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  background: url('./fondo.png') center center / cover no-repeat;
+  justify-content: flex-end;
+  border-radius: 0;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+app-navbar {
+  /* Floating effect over background */
+  position: absolute;
+  top: 0;
+  left: 38px;
+  border-radius: 10px;
+  width:100%;
+}
+
+.hero-content {
+  z-index: 2;
+  max-width: 550px;
+  margin-left: auto;
+  margin-right: 60px;
+  padding: 60px 44px 60px 44px;
+  background: rgba(18, 20, 30, 0);
+  border-radius: 18px;
+  box-shadow: 0 10px 48px 0 rgba(20, 20, 28, 0);
+  color: #fff;
+  position: relative;
+  top: 110px;
+}
+
+.hero-content h1 {
+  font-size: 2.7rem;
+  font-weight: 900;
+  line-height: 1.13;
+  margin-bottom: 22px;
+}
+
+.hero-content p {
+  font-size: 1.16rem;
+  line-height: 1.6;
+  color: #f1f2f7;
+  margin-bottom: 38px;
+}
+
+.cta-group {
+  display: flex;
+  gap: 1.1rem;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 0.7rem 2rem;
+  font-size: 1.05rem;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+  border: none;
+  transition: background 0.14s, transform 0.11s;
+  cursor: pointer;
+}
+
+.cta-btn--orange {
+  background: #ff6600;
+  color: #fff;
+  box-shadow: 0 6px 16px rgba(255,102,0,0.15);
+}
+.cta-btn--orange:hover {
+  background: #de5700;
+  transform: translateY(-1px);
+}
+.cta-btn--dark {
+  background: #181825;
+  color: #fff;
+  box-shadow: 0 4px 20px rgba(40,42,51,0.09);
+}
+.cta-btn--dark:hover {
+  background: #23262d;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .hero-content {
+    margin-right: 0;
+    max-width: 98vw;
+    padding: 38px 14px;
+    background: rgba(20,20,30,0.92);
+    top: 60px;
+  }
+  .hero {
+    min-height: 350px;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: start;
+  }
+  app-navbar {
+    top: 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-content {
+    padding: 16px 5px;
+    font-size: 1rem;
+    background: rgba(20,20,30,0.96);
+    border-radius: 10px;
+    top: 38px;
+  }
+  .hero-content h1 {
+    font-size: 1.4rem;
+  }
+  .cta-btn {
+    padding: 0.5rem 1.1rem;
+    font-size: 0.96rem;
+  }
+}

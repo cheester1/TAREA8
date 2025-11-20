@@ -1,0 +1,48 @@
+<nav class="navbar">
+  <div class="brand" aria-label="Nickel brand">
+    <span class="logo" aria-hidden="true">
+      <!-- SVG real usado por Nickel -->
+      <svg width="26" height="26" viewBox="0 0 26 26" fill="none">
+        <circle cx="13" cy="13" r="12" stroke="#fff" stroke-width="2"/>
+        <circle cx="13" cy="13" r="6" stroke="#fff" stroke-width="2"/>
+        <circle cx="13" cy="13" r="2.4" fill="#fff"/>
+      </svg>
+    </span>
+    <span class="brand-text">nickel</span>
+  </div>
+
+  <ul class="links">
+    <li class="dropdown special-dropdown">
+      <button class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+        Products
+        <span class="dropdown-arrow">&#9662;</span>
+      </button>
+      <ul class="dropdown-menu">
+        <li><a routerLink="/products/payments">Payments</a></li>
+        <li><a routerLink="/products/collections">Collections</a></li>
+      </ul>
+    </li>
+    <li class="dropdown">
+      <button class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+        Company
+        <span class="dropdown-arrow">&#9662;</span>
+      </button>
+      <ul class="dropdown-menu">
+        <li><a routerLink="/company/team">Team</a></li>
+        <li><a routerLink="/company/careers">Careers</a></li>
+        <li><a routerLink="/company/about">About</a></li>
+      </ul>
+    </li>
+    <li>
+      <a routerLink="/pricing">Pricing</a>
+    </li>
+    <li>
+      <a routerLink="/accountants">For Accountants</a>
+    </li>
+  </ul>
+
+  <div class="actions">
+    <a routerLink="/login" class="action-btn action-btn--outline action-btn--bold">Log in</a>
+    <a routerLink="/get-started" class="action-btn action-btn--primary action-btn--bold">Get started</a>
+  </div>
+</nav>
